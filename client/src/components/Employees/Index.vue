@@ -7,7 +7,7 @@
     
     <div v-for="employee in employees" v-bind:key="employee.id">
       <p>ID: {{ employee.id }}</p>
-      <p>ชื่อ-นามสกุล: {{ employee.firstname }} {{ employee.lastname }}</p>
+      <p>ชื่อ-นามสกุล: {{ employee.firstName }} {{ employee.lastName }}</p>
       <p>อีเมล: {{ employee.email }}</p>
       <p>
         <button @click="navigateTo('/employee/'+employee.id)">ดูข้อมูล Employee</button>
